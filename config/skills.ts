@@ -9,153 +9,103 @@ export interface skillsInterface {
 
 export const skillsUnsorted: skillsInterface[] = [
   {
+    name: "React",
+    description:
+      "Interfaces ricas e reativas com componentes reutilizáveis, hooks e gestão de estado.",
+    rating: 5,
+    icon: Icons.react,
+  },
+  {
     name: "Next.js",
     description:
-      "Effortlessly build dynamic apps with routing, layouts, loading UI, and API routes.",
+      "Aplicações rápidas e otimizadas para SEO com SSR, rotas, layouts e API routes.",
     rating: 5,
     icon: Icons.nextjs,
   },
   {
-    name: "React",
+    name: "TypeScript",
     description:
-      "Craft interactive user interfaces using components, state, props, and virtual DOM.",
-    rating: 5,
-    icon: Icons.react,
-  },
-  // {
-  //   name: "GraphQL",
-  //   description:
-  //     "Fetch data precisely with a powerful query language for APIs and runtime execution.",
-  //   rating: 4,
-  //   icon: Icons.graphql,
-  // },
-  // {
-  //   name: "Nest.js",
-  //   description:
-  //     "Create scalable and modular applications with a progressive Node.js framework.",
-  //   rating: 4,
-  //   icon: Icons.nestjs,
-  // },
-  {
-    name: "express.js",
-    description:
-      "Build web applications and APIs quickly using a fast, unopinionated Node.js framework.",
-    rating: 5,
-    icon: Icons.express,
-  },
-  {
-    name: "Node.js",
-    description:
-      "Run JavaScript on the server side, enabling dynamic and responsive applications.",
-    rating: 5,
-    icon: Icons.nodejs,
-  },
-  // {
-  //   name: "MongoDB",
-  //   description:
-  //     "Store and retrieve data seamlessly with a flexible and scalable NoSQL database.",
-  //   rating: 5,
-  //   icon: Icons.mongodb,
-  // },
-  {
-    name: "Typescript",
-    description:
-      "Enhance JavaScript with static types, making code more understandable and reliable.",
+      "Código tipado, mais seguro e fácil de manter em projetos de qualquer dimensão.",
     rating: 5,
     icon: Icons.typescript,
   },
   {
-    name: "Javascript",
+    name: "Node.js & Express",
     description:
-      "Create interactive and dynamic web experiences with the versatile scripting language.",
+      "APIs REST, integrações e serviços back-end performantes em JavaScript.",
     rating: 5,
-    icon: Icons.javascript,
+    icon: Icons.nodejs,
   },
   {
-    name: "HTML 5",
+    name: "n8n",
     description:
-      "Structure web content beautifully with the latest version of HyperText Markup Language.",
-    rating: 4,
-    icon: Icons.html5,
+      "Automação de processos: fluxos, webhooks, integrações de APIs e pipelines de dados.",
+    rating: 5,
+    icon: Icons.workflow,
   },
   {
-    name: "CSS 3",
+    name: "Pipedrive & RD Station",
     description:
-      "Style web pages creatively with the latest iteration of Cascading Style Sheets.",
+      "Pipelines comerciais automatizados, recuperação de vendas e nutrição de leads.",
     rating: 4,
-    icon: Icons.css3,
+    icon: Icons.target,
   },
   {
-    name: "React Native",
+    name: "PHP & Laravel",
     description:
-      "Develop cross-platform mobile apps using React for consistent and engaging experiences.",
+      "Back-ends robustos com Laravel: autenticação, Eloquent, filas e APIs.",
     rating: 4,
-    icon: Icons.react,
+    icon: Icons.laravel,
   },
-  // {
-  //   name: "Angular",
-  //   description:
-  //     "Build dynamic web apps with a TypeScript-based open-source framework by Google.",
-  //   rating: 3,
-  //   icon: Icons.angular,
-  // },
-  // {
-  //   name: "Redux",
-  //   description:
-  //     "Manage app state effectively using a predictable and centralized state container.",
-  //   rating: 4,
-  //   icon: Icons.redux,
-  // },
-  // {
-  //   name: "Socket.io",
-  //   description:
-  //     "Enable real-time, bidirectional communication between clients and servers effortlessly.",
-  //   rating: 3,
-  //   icon: Icons.socketio,
-  // },
   {
-    name: "Material UI",
+    name: "MySQL & SQL Server",
     description:
-      "Create stunning and responsive UIs with a popular React UI framework.",
+      "Modelação, consultas e administração de bases de dados relacionais.",
     rating: 4,
-    icon: Icons.mui,
+    icon: Icons.mysql,
   },
-
+  {
+    name: "Supabase",
+    description:
+      "Postgres gerido, autenticação e storage para entregar produtos rapidamente.",
+    rating: 4,
+    icon: Icons.supabase,
+  },
+  {
+    name: "Prisma & Knex.js",
+    description:
+      "Acesso a dados tipado, migrações e query builders para Node.js.",
+    rating: 4,
+    icon: Icons.prisma,
+  },
   {
     name: "Tailwind CSS",
     description:
-      "Design beautiful, modern websites faster with a utility-first CSS framework.",
+      "Design consistente e responsivo com uma abordagem utility-first.",
     rating: 5,
     icon: Icons.tailwindcss,
   },
-  // {
-  //   name: "AWS",
-  //   description:
-  //     "Utilize Amazon Web Services to build and deploy scalable, reliable, and secure applications.",
-  //   rating: 3,
-  //   icon: Icons.amazonaws,
-  // },
   {
-    name: "Bootstrap",
+    name: "Infra & DevOps",
     description:
-      "Quickly create responsive and appealing web designs using a popular CSS framework.",
-    rating: 2,
-    icon: Icons.bootstrap,
+      "Deploy e gestão de servidores com EasyPanel, cPanel, Git e Linux (CentOS).",
+    rating: 4,
+    icon: Icons.linux,
   },
   {
-    name: "MySQL",
+    name: "Docker",
     description:
-      "Manage and organize relational databases efficiently for data-driven applications.",
-    rating: 2,
-    icon: Icons.mysql,
+      "Containerização de APIs e serviços com Dockerfile e Docker Compose, para ambientes de desenvolvimento e deploy consistentes.",
+    rating: 4,
+    icon: Icons.docker,
   },
-  // {
-  //   name: "Netlify",
-  //   description:
-  //     "Manage and organize relational databases efficiently for data-driven applications.",
-  //   rating: 4,
-  //   icon: Icons.netlify,
-  // },
+  {
+    name: "Postman & Swagger",
+    description:
+      "Testes de APIs REST com Postman (coleções, ambientes, autenticação) e documentação/teste de endpoints com Swagger (OpenAPI).",
+    rating: 4,
+    icon: Icons.postman,
+  },
 ];
 
 export const skills = skillsUnsorted

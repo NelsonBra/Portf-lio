@@ -8,67 +8,70 @@ type PagesConfig = {
       title: string;
       description: string;
     };
-    // featuredDescription: string;
   };
 };
 
 export const pagesConfig: PagesConfig = {
   home: {
-    title: "Home",
-    description: "Welcome to my portfolio website.",
+    title: "Início",
+    description: "Portfólio de Nelson Bravo.",
     metadata: {
-      title: "Home",
-      description: "Nelson Bravo's portfolio website.",
+      title: "Início",
+      description:
+        "Portfólio de Nelson Bravo — Engenheiro Informático, Desenvolvedor Full-Stack e especialista em Automação & CRM.",
     },
   },
   skills: {
-    title: "Skills",
-    description: "The Skill Set That Powers My Work and Growth.",
+    title: "Competências",
+    description:
+      "As tecnologias e ferramentas com que construo produtos, integrações e automações.",
     metadata: {
-      title: "Skills",
+      title: "Competências",
       description:
-        "Nelson Bravo's key skills that define his professional identity.",
+        "Competências técnicas de Nelson Bravo: front-end, back-end, bases de dados, automação e CRM.",
     },
   },
   experience: {
-    title: "Experience",
-    description: "Highlighting career journey and impactful projects.",
+    title: "Projetos",
+    description:
+      "Uma seleção de produtos que desenhei e desenvolvi, do conceito à produção.",
     metadata: {
-      title: "Experience",
-      description: "Nelson Bravo's experience in building web applications.",
+      title: "Projetos",
+      description: "Projetos e aplicações web desenvolvidos por Nelson Bravo.",
     },
   },
   contact: {
-    title: "Contact",
-    description: "Let's connect and explore collaborations.",
+    title: "Contacto",
+    description:
+      "Tem um projeto, uma vaga ou um processo para automatizar? Vamos conversar.",
     metadata: {
-      title: "Contact",
-      description: "Contact Nelson Bravo.",
+      title: "Contacto",
+      description: "Entre em contacto com Nelson Bravo.",
     },
   },
   contributions: {
-    title: "Contributions",
-    description: "Open-source contributions and community involvement.",
+    title: "Contribuições",
+    description: "Contribuições open-source e envolvimento na comunidade.",
     metadata: {
-      title: "Contributions",
-      description:
-        "Nelson Bravo's open-source contributions and community involvement.",
+      title: "Contribuições",
+      description: "Contribuições open-source de Nelson Bravo.",
     },
   },
   resume: {
-    title: "Resume",
-    description: "Nelson Bravo's resume.",
+    title: "Currículo",
+    description: "Currículo de Nelson Bravo.",
     metadata: {
-      title: "Resume",
-      description: "Nelson Bravo's resume.",
+      title: "Currículo",
+      description: "Currículo de Nelson Bravo.",
     },
   },
   career: {
-    title: "Career Timeline",
-    description: "Professional journey and experience timeline.",
+    title: "Percurso",
+    description:
+      "Experiência profissional, formação académica e formações complementares.",
     metadata: {
-      title: "Career Timeline",
-      description: "Nelson Bravo's professional journey and career timeline.",
+      title: "Percurso profissional",
+      description: "Percurso profissional e académico de Nelson Bravo.",
     },
   },
 };

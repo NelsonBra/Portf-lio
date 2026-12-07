@@ -2,38 +2,22 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Naman Barkiya Portfolio",
-    short_name: "Naman's Portfolio",
+    name: "Nelson Bravo — Portfólio",
+    short_name: "Nelson Bravo",
     description:
-      "Naman Barkiya's modern developer portfolio built with Next.js - available as an open-source template",
+      "Portfólio de Nelson Bravo — Engenheiro Informático, Desenvolvedor Full-Stack e especialista em Automação & CRM.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
+    background_color: "#080b12",
+    theme_color: "#080b12",
     icons: [
       {
         src: "/favicon.ico",
         sizes: "64x64",
-        type: "image/png",
-      },
-      {
-        src: "/favicon.ico",
-        sizes: "64x64",
-        type: "image/png",
-        purpose: "maskable",
+        type: "image/x-icon",
       },
     ],
-    categories: [
-      "portfolio",
-      "template",
-      "development",
-      "nextjs",
-      "react",
-      "developer",
-      "web development",
-      "open source",
-    ],
-    lang: "en",
+    lang: "pt",
     dir: "ltr",
     scope: "/",
   };

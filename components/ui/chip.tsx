@@ -4,8 +4,8 @@ interface ChipProps {
 
 export default function Chip({ content }: ChipProps) {
   return (
-    <div className="center relative inline-block select-none whitespace-nowrap rounded-md py-2 px-3 align-baseline font-sans text-xs font-bold leading-none text-primary border border-border bg-background">
+    <span className="inline-flex select-none items-center whitespace-nowrap rounded-full border bg-background/60 px-3 py-1 text-xs font-medium text-foreground/80">
       {content}
-    </div>
+    </span>
   );
 }

@@ -1,26 +1,20 @@
 export const routesConfig: any = {
   mainNav: [
     {
-      title: "Skills",
-      href: "/skills",
-    },
-    {
-      title: "Experience",
+      title: "Projetos",
       href: "/experience",
     },
     {
-      title: "Career",
+      title: "Percurso",
       href: "/career",
     },
-  
     {
-      title: "Contact",
+      title: "Competências",
+      href: "/skills",
+    },
+    {
+      title: "Contacto",
       href: "/contact",
     },
-
-    //   {
-    //   title: "Contributions",
-    //   href: "/contributions",
-    // },
   ],
 };

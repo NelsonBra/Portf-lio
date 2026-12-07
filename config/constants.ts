@@ -54,7 +54,23 @@ export type ValidSkills =
   | "Laravel"
   | "Refine"
   | "Tailwind.css"
-  | "PHP";
+  | "PHP"
+  | "SQL Server"
+  | "Knex.js"
+  | "n8n"
+  | "Pipedrive"
+  | "RD Station"
+  | "Lovable"
+  | "CloudCode"
+  | "EasyPanel"
+  | "cPanel"
+  | "Linux"
+  | "C#"
+  | "WordPress"
+  | "REST APIs"
+  | "Vite"
+  | "React Query"
+  | "Ant Design";
 
 export type ValidCategory =
   | "Full Stack"
@@ -63,9 +79,11 @@ export type ValidCategory =
   | "UI/UX"
   | "Web Dev"
   | "Mobile Dev"
-  | "3D Modeling";
+  | "3D Modeling"
+  | "Automação"
+  | "CRM";
 
-export type ValidExpType = "Personal Project" | "Professional";
+export type ValidExpType = "Personal Project" | "Professional" | "Academic";
 
 export type ValidPages =
   | "home"

@@ -16,17 +16,18 @@ import {
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import { siteConfig } from "@/config/site";
 import { useModalStore } from "@/hooks/use-modal-store";
 
 const formSchema = z.object({
   name: z.string().min(3, {
-    message: "Name must contain at least 3 characters.",
+    message: "O nome deve ter pelo menos 3 caracteres.",
   }),
-  email: z.string().email("Please enter a valid email."),
+  email: z.string().email("Introduza um email válido."),
   message: z.string().min(10, {
-    message: "Please write something more descriptive.",
+    message: "Escreva uma mensagem um pouco mais detalhada.",
   }),
-  social: z.string().url().optional().or(z.literal("")),
+  social: z.string().url("Introduza um link válido.").optional().or(z.literal("")),
 });
 
 export function ContactForm() {
@@ -44,7 +45,18 @@ export function ContactForm() {
     },
   });
 
-  // 2. Define a submit handler.
+  // If the contact API is not configured (no GOOGLE_FORM_* env vars),
+  // fall back to opening the visitor's email client with the message.
+  function openMailFallback(values: z.infer<typeof formSchema>) {
+    const subject = encodeURIComponent(`Contacto via portfólio — ${values.name}`);
+    const body = encodeURIComponent(
+      `${values.message}\n\n${values.name}\n${values.email}${
+        values.social ? `\n${values.social}` : ""
+      }`
+    );
+    window.location.href = `mailto:${siteConfig.email}?subject=${subject}&body=${body}`;
+  }
+
   async function onSubmit(values: z.infer<typeof formSchema>) {
     try {
       const response = await fetch("/api/contact", {
@@ -55,18 +67,19 @@ export function ContactForm() {
         body: JSON.stringify(values),
       });
 
-      form.reset();
-
       if (response.status === 200) {
+        form.reset();
         storeModal.onOpen({
-          title: "Thankyou!",
+          title: "Obrigado!",
           description:
-            "Your message has been received! I appreciate your contact and will get back to you shortly.",
+            "A sua mensagem foi recebida. Agradeço o contacto e responderei brevemente.",
           icon: Icons.successAnimated,
         });
+      } else {
+        openMailFallback(values);
       }
     } catch (err) {
-      console.log("Err!", err);
+      openMailFallback(values);
     }
   }
 
@@ -74,16 +87,16 @@ export function ContactForm() {
     <Form {...form}>
       <form
         onSubmit={form.handleSubmit(onSubmit)}
-        className="space-y-8 min-w-full"
+        className="space-y-6 min-w-full"
       >
         <FormField
           control={form.control}
           name="name"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Name</FormLabel>
+              <FormLabel>Nome</FormLabel>
               <FormControl>
-                <Input placeholder="Enter your name" {...field} />
+                <Input placeholder="O seu nome" {...field} />
               </FormControl>
               {/* <FormDescription>
                                 This is your public display name.
@@ -99,7 +112,7 @@ export function ContactForm() {
             <FormItem>
               <FormLabel>Email</FormLabel>
               <FormControl>
-                <Input placeholder="Enter your email" {...field} />
+                <Input placeholder="nome@empresa.com" {...field} />
               </FormControl>
               <FormMessage />
             </FormItem>
@@ -110,9 +123,9 @@ export function ContactForm() {
           name="message"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Message</FormLabel>
+              <FormLabel>Mensagem</FormLabel>
               <FormControl>
-                <Textarea placeholder="Enter your message" {...field} />
+                <Textarea rows={6} placeholder="Conte-me sobre o seu projeto ou oportunidade…" {...field} />
               </FormControl>
               <FormMessage />
             </FormItem>
@@ -123,9 +136,9 @@ export function ContactForm() {
           name="social"
           render={({ field }) => (
             <FormItem>
-              <FormLabel>Social (optional)</FormLabel>
+              <FormLabel>Website / LinkedIn (opcional)</FormLabel>
               <FormControl>
-                <Input placeholder="Link for social account" {...field} />
+                <Input placeholder="https://" {...field} />
               </FormControl>
               {/* <FormDescription>
                                 This is your public display name.
@@ -134,7 +147,10 @@ export function ContactForm() {
             </FormItem>
           )}
         />
-        <Button type="submit">Submit</Button>
+        <Button type="submit" size="lg" className="w-full rounded-full sm:w-auto sm:px-8" disabled={form.formState.isSubmitting}>
+          {form.formState.isSubmitting ? "A enviar…" : "Enviar mensagem"}
+          <Icons.arrowRight className="ml-2 h-4 w-4" />
+        </Button>
       </form>
     </Form>
   );

@@ -1,4 +1,5 @@
 import { Icons } from "@/components/common/icons";
+import { siteConfig } from "@/config/site";
 
 interface SocialInterface {
   name: string;
@@ -9,27 +10,21 @@ interface SocialInterface {
 
 export const SocialLinks: SocialInterface[] = [
   {
-    name: "Github",
+    name: "GitHub",
     username: "@NelsonBra",
     icon: Icons.gitHub,
-    link: "https://github.com/NelsonBra/",
+    link: siteConfig.links.github,
   },
   {
     name: "LinkedIn",
     username: "Nelson Bravo",
     icon: Icons.linkedin,
-    link: "https://www.linkedin.com/in/nelson-bravo-825196227?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app",
+    link: siteConfig.links.linkedin,
   },
-  // {
-  //   name: "Twitter",
-  //   username: "@namanbarkiya",
-  //   icon: Icons.twitter,
-  //   link: "https://twitter.com/namanbarkiya",
-  // },
   {
-    name: "Gmail",
-    username: "NelsonBravo",
+    name: "Email",
+    username: siteConfig.email,
     icon: Icons.gmail,
-    link: "bravonelson014@gmail.com",
+    link: `mailto:${siteConfig.email}`,
   },
 ];
