@@ -45,10 +45,9 @@ export function ContactForm() {
     },
   });
 
-  // If the contact API is not configured (no GOOGLE_FORM_* env vars),
-  // fall back to opening the visitor's email client with the message.
+  // Without a Web3Forms key, fall back to opening the visitor's email client.
   function openMailFallback(values: z.infer<typeof formSchema>) {
-    const subject = encodeURIComponent(`Contacto via portfólio — ${values.name}`);
+    const subject = encodeURIComponent(`Contacto via portfólio: ${values.name}`);
     const body = encodeURIComponent(
       `${values.message}\n\n${values.name}\n${values.email}${
         values.social ? `\n${values.social}` : ""
@@ -58,16 +57,35 @@ export function ContactForm() {
   }
 
   async function onSubmit(values: z.infer<typeof formSchema>) {
+    const accessKey = process.env.NEXT_PUBLIC_WEB3FORMS_KEY;
+    if (!accessKey) {
+      openMailFallback(values);
+      return;
+    }
+
     try {
-      const response = await fetch("/api/contact", {
+      // Web3Forms sends the message straight to the site owner's inbox.
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
+          Accept: "application/json",
         },
-        body: JSON.stringify(values),
+        body: JSON.stringify({
+          access_key: accessKey,
+          subject: `Novo contacto pelo portfólio: ${values.name}`,
+          from_name: "Portfólio Nelson Bravo",
+          replyto: values.email,
+          name: values.name,
+          email: values.email,
+          message: values.message,
+          website: values.social || "",
+          botcheck: "",
+        }),
       });
+      const result = await response.json().catch(() => null);
 
-      if (response.status === 200) {
+      if (response.ok && result?.success) {
         form.reset();
         storeModal.onOpen({
           title: "Obrigado!",
@@ -125,7 +143,7 @@ export function ContactForm() {
             <FormItem>
               <FormLabel>Mensagem</FormLabel>
               <FormControl>
-                <Textarea rows={6} placeholder="Conte-me sobre o seu projeto ou oportunidade…" {...field} />
+                <Textarea rows={6} placeholder="Conte-me sobre o seu projeto…" {...field} />
               </FormControl>
               <FormMessage />
             </FormItem>
