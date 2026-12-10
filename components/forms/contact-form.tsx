@@ -65,23 +65,20 @@ export function ContactForm() {
 
     try {
       // Web3Forms sends the message straight to the site owner's inbox.
+      // FormData keeps this a "simple" request: no CORS preflight.
+      const data = new FormData();
+      data.append("access_key", accessKey);
+      data.append("subject", `Novo contacto pelo portfólio: ${values.name}`);
+      data.append("from_name", "Portfólio Nelson Bravo");
+      data.append("replyto", values.email);
+      data.append("name", values.name);
+      data.append("email", values.email);
+      data.append("message", values.message);
+      if (values.social) data.append("website", values.social);
+
       const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          access_key: accessKey,
-          subject: `Novo contacto pelo portfólio: ${values.name}`,
-          from_name: "Portfólio Nelson Bravo",
-          replyto: values.email,
-          name: values.name,
-          email: values.email,
-          message: values.message,
-          website: values.social || "",
-          botcheck: "",
-        }),
+        body: data,
       });
       const result = await response.json().catch(() => null);
 
