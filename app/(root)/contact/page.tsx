@@ -43,7 +43,6 @@ const channels = [
 export default function ContactPage() {
   return (
     <PageContainer
-      eyebrow="Vamos conversar"
       title={pagesConfig.contact.title}
       description={pagesConfig.contact.description}
     >
@@ -78,7 +77,7 @@ export default function ContactPage() {
                 <c.icon className="h-5 w-5" />
               </span>
               <div className="min-w-0 flex-1">
-                <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
+                <p className="text-sm text-muted-foreground">
                   {c.label}
                 </p>
                 <p className="truncate font-medium">{c.value}</p>
@@ -91,7 +90,7 @@ export default function ContactPage() {
               <Icons.mapPin className="h-5 w-5" />
             </span>
             <div>
-              <p className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
+              <p className="text-sm text-muted-foreground">
                 Localização
               </p>
               <p className="font-medium">{siteConfig.location}</p>

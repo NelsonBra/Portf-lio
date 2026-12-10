@@ -7,7 +7,7 @@ export const siteConfig = {
   fullName: "Nelson Leandro Matias Bravo",
   username: "NelsonBra",
   role: "Engenheiro Informático · Full-Stack · Automação & CRM",
-  location: "Camama, Luanda — Angola",
+  location: "Camama, Luanda, Angola",
   email: "bravonelson014@gmail.com",
   phone: "+244 935 129 198",
   phoneHref: "tel:+244935129198",

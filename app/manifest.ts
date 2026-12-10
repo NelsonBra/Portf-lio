@@ -5,7 +5,7 @@ export default function manifest(): MetadataRoute.Manifest {
     name: "Nelson Bravo — Portfólio",
     short_name: "Nelson Bravo",
     description:
-      "Portfólio de Nelson Bravo — Engenheiro Informático, Desenvolvedor Full-Stack e especialista em Automação & CRM.",
+      "Portfólio de Nelson Bravo, engenheiro informático e desenvolvedor full-stack em Luanda.",
     start_url: "/",
     display: "standalone",
     background_color: "#080b12",

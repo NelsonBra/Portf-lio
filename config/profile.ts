@@ -1,9 +1,9 @@
 // Content taken from the CV (assets/CV_Nelson_Bravo_2025.pdf)
 
 export const profile = {
-  headline: "Construo produtos web e automações que fazem o negócio andar mais rápido.",
+  headline: "Sou engenheiro informático e trabalho há mais de 5 anos com React, Next.js e Node.js. Faço sites, sistemas de gestão e automações com n8n, e configuro CRMs como o Pipedrive e o RD Station.",
   summary:
-    "Engenheiro Informático com mais de 5 anos de experiência em desenvolvimento full-stack. Especializado em aplicações web modernas com React, Next.js e Node.js, com crescente atuação em automação de processos de negócio, integração de CRMs e ferramentas No-Code/Low-Code. Orientado à qualidade, eficiência e entrega de valor real em cada projeto.",
+    "Comecei como programador full-stack e passei por empresas de software e de consultoria em Luanda. Hoje divido o tempo entre dois tipos de trabalho: desenvolver aplicações web (front-end, API e base de dados) e automatizar processos comerciais, ligando o WhatsApp, formulários e CRMs para que a equipa não perca contactos nem tenha de copiar dados à mão. O projeto em que mais investi é o Tolex, um CRM para empresas angolanas que desenhei e desenvolvi do zero.",
 };
 
 export const stats = [
@@ -18,21 +18,21 @@ export const services = [
     icon: "code",
     title: "Desenvolvimento Full-Stack",
     description:
-      "Aplicações web modernas, rápidas e responsivas com React, Next.js, Node.js e Laravel — do front-end à base de dados.",
+      "Sites, painéis e sistemas internos com React, Next.js, Node.js ou Laravel. Trato do front-end, da API e da base de dados.",
     tags: ["React", "Next.js", "Node.js", "Laravel"],
   },
   {
     icon: "workflow",
     title: "Automação de Processos",
     description:
-      "Fluxos com n8n que ligam sistemas, eliminam tarefas manuais e integram APIs e pipelines de dados.",
+      "Fluxos em n8n que passam dados de um sistema para outro: formulários, WhatsApp, e-mail, folhas de cálculo e APIs.",
     tags: ["n8n", "APIs", "Webhooks", "Supabase"],
   },
   {
     icon: "crm",
     title: "CRM & Vendas",
     description:
-      "Configuração de Pipedrive e RD Station: pipelines automatizados, recuperação de vendas e nutrição de leads.",
+      "Configuração do Pipedrive e do RD Station: funis de venda, seguimento automático de contactos e recuperação de vendas perdidas.",
     tags: ["Pipedrive", "RD Station", "Funis"],
   },
 ] as const;
@@ -68,7 +68,7 @@ export const education: {
     link: { href: "/experience/vitrine-virtual-ispaj", label: "Ver o projeto final" },
   },
   {
-    title: "Ensino Secundário — Ciências Físicas e Biológicas",
+    title: "Ensino Secundário, Ciências Físicas e Biológicas",
     institution: "",
     period: "2016 – 2019",
     note: "",
@@ -104,5 +104,5 @@ export const certifications = [
 
 export const languages = [
   { name: "Português", level: "Nativo" },
-  { name: "Inglês", level: "Intermédio — leitura e escrita técnica" },
+  { name: "Inglês", level: "Intermédio (leitura e escrita técnica)" },
 ];

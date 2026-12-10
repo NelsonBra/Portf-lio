@@ -18,13 +18,13 @@ export const pagesConfig: PagesConfig = {
     metadata: {
       title: "Início",
       description:
-        "Portfólio de Nelson Bravo — Engenheiro Informático, Desenvolvedor Full-Stack e especialista em Automação & CRM.",
+        "Portfólio de Nelson Bravo, engenheiro informático e desenvolvedor full-stack em Luanda. Aplicações web, automação com n8n e CRM.",
     },
   },
   skills: {
     title: "Competências",
     description:
-      "As tecnologias e ferramentas com que construo produtos, integrações e automações.",
+      "As tecnologias e ferramentas com que trabalho.",
     metadata: {
       title: "Competências",
       description:
@@ -34,7 +34,7 @@ export const pagesConfig: PagesConfig = {
   experience: {
     title: "Projetos",
     description:
-      "Uma seleção de produtos que desenhei e desenvolvi, do conceito à produção.",
+      "Alguns dos sistemas que desenvolvi, sozinho ou em equipa.",
     metadata: {
       title: "Projetos",
       description: "Projetos e aplicações web desenvolvidos por Nelson Bravo.",
@@ -43,7 +43,7 @@ export const pagesConfig: PagesConfig = {
   contact: {
     title: "Contacto",
     description:
-      "Tem um projeto, uma vaga ou um processo para automatizar? Vamos conversar.",
+      "Tem um projeto ou um processo que quer automatizar? Fale comigo.",
     metadata: {
       title: "Contacto",
       description: "Entre em contacto com Nelson Bravo.",

@@ -43,7 +43,7 @@ export interface ExperienceInterface {
 export const Experiences: ExperienceInterface[] = [
   {
     id: "tolex",
-    companyName: "Tolex — CRM de Vendas",
+    companyName: "Tolex CRM",
     tagline: "SaaS de CRM feito em Angola · tolex.ao",
     role: "Conceção, arquitetura e desenvolvimento full-stack",
     type: "Professional",
@@ -75,7 +75,7 @@ export const Experiences: ExperienceInterface[] = [
       {
         title: "Landing page e aquisição",
         description:
-          "Site público com proposta de valor, comparação, preços em Kwanzas e onboarding por 500 Kz — pré-renderizado (SSR) para SEO.",
+          "Site público com proposta de valor, comparação, preços em Kwanzas e onboarding por 500 Kz, pré-renderizado (SSR) para SEO.",
         imgArr: ["/experience/tolex/hero.jpg"],
       },
       {
@@ -100,7 +100,7 @@ export const Experiences: ExperienceInterface[] = [
     ],
     descriptionDetails: {
       paragraphs: [
-        "O Tolex nasceu de um problema comum nas empresas angolanas: as vendas vivem no WhatsApp e em folhas de Excel, e o custo disso aparece nos negócios que não se fecham. Concebi e desenvolvi um CRM pensado para o mercado local — em português de Angola, com preços e pagamentos em Kwanzas e operação no telemóvel.",
+        "O Tolex nasceu de um problema comum nas empresas angolanas: as vendas vivem no WhatsApp e em folhas de Excel, e o custo disso aparece nos negócios que não se fecham. Concebi e desenvolvi um CRM pensado para o mercado local: em português de Angola, com preços e pagamentos em Kwanzas e operação no telemóvel.",
         "É uma plataforma SaaS multi-empresa (multi-tenant) com front-end em React + TypeScript e back-end em Supabase (PostgreSQL, Row Level Security, Edge Functions e cron jobs). Integra pagamentos via Multicaixa Express (EMIS) e referências ProxyPay, e-mail com Google OAuth, um agente de WhatsApp com IA e proteção anti-bot com Cloudflare Turnstile.",
         "Além do pipeline e do dashboard, o produto inclui metas com alertas, deteção de clientes inativos, automações pós-venda personalizáveis, ranking da equipa, formulários com rastreio UTM e relatórios exportáveis em PDF.",
       ],
@@ -117,7 +117,7 @@ export const Experiences: ExperienceInterface[] = [
   },
   {
     id: "tolex-comunidade",
-    companyName: "Tolex Comunidade — Consultores",
+    companyName: "Tolex Comunidade",
     tagline: "Plataforma da comunidade de consultores certificados Tolex",
     role: "Conceção e desenvolvimento full-stack (app do consultor + backoffice)",
     type: "Professional",
@@ -182,7 +182,7 @@ export const Experiences: ExperienceInterface[] = [
   },
   {
     id: "vitrine-virtual-ispaj",
-    companyName: "Vitrine Virtual Académica — ISPAJ",
+    companyName: "Vitrine Virtual Académica (ISPAJ)",
     tagline: "Trabalho de Fim de Curso · defendido e aprovado",
     role: "Projeto de licenciatura: análise, conceção e desenvolvimento full-stack",
     type: "Academic",
@@ -197,7 +197,7 @@ export const Experiences: ExperienceInterface[] = [
     coverImg: "/experience/tfc/bo-estatisticas.png",
     pagesInfoArr: [
       {
-        title: "Portal do estudante — pagamentos online",
+        title: "Portal do estudante e pagamentos online",
         description:
           "O aluno entra na sua área, paga propinas e emolumentos com envio de comprovativo e acompanha o estado de cada pagamento (pendente ou pago) por ano letivo.",
         imgArr: [
@@ -266,7 +266,7 @@ export const Experiences: ExperienceInterface[] = [
   },
   {
     id: "la-gran-via",
-    companyName: "La Gran Via — Reservas",
+    companyName: "La Gran Via Reservas",
     tagline: "Sistema de reservas hoteleiras · NewData Solutions",
     role: "Arquitetura & desenvolvimento front-end",
     type: "Professional",
@@ -300,7 +300,7 @@ export const Experiences: ExperienceInterface[] = [
     descriptionDetails: {
       paragraphs: [
         "Na NewData Solutions liderei o desenvolvimento front-end das duas aplicações que compõem o sistema de reservas do hotel La Gran Via: o Frontoffice, onde o cliente pesquisa e reserva, e o Backoffice, onde a equipa do hotel gere quartos, hóspedes e reservas.",
-        "O foco foi uma experiência rápida e clara em qualquer dispositivo — a maioria das reservas acontece no telemóvel — com formulários dinâmicos, validações e feedback em cada passo do processo.",
+        "O foco foi uma experiência rápida e clara em qualquer dispositivo (a maioria das reservas acontece no telemóvel), com formulários dinâmicos, validações e feedback em cada passo do processo.",
         "Fui também responsável pela arquitetura, estrutura e organização das duas bases de código, garantindo escalabilidade e facilidade de manutenção.",
       ],
       bullets: [
@@ -314,7 +314,7 @@ export const Experiences: ExperienceInterface[] = [
   },
   {
     id: "gestihotels-backoffice",
-    companyName: "GestiHotels — Backoffice de Reservas",
+    companyName: "GestiHotels Backoffice",
     tagline: "Gestão hoteleira para o La Gran Via · NewData / Disruptiva",
     role: "Principal autor do backoffice e contribuidor da API",
     type: "Professional",

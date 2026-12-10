@@ -15,7 +15,6 @@ export const metadata: Metadata = {
 export default function SkillsPage() {
   return (
     <PageContainer
-      eyebrow="Stack técnico"
       title={pagesConfig.skills.title}
       description={pagesConfig.skills.description}
     >
@@ -31,7 +30,7 @@ export default function SkillsPage() {
             key={g.title}
             className="grid grid-cols-1 gap-2 p-6 md:grid-cols-[240px_1fr] md:items-center"
           >
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-primary">
+            <p className="text-sm font-semibold text-foreground">
               {g.title}
             </p>
             <ChipContainer textArr={g.items} />

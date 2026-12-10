@@ -37,16 +37,16 @@ export default function Experience({ params }: ExperiencePageProps) {
   const facts = [
     { label: "Tipo", value: exp.type === "Professional" ? "Profissional" : exp.type === "Academic" ? "Académico" : "Pessoal" },
     { label: "Papel", value: exp.role ?? "Desenvolvimento full-stack" },
-    { label: "Período", value: `${exp.startDate.getFullYear()} — ${exp.endDate === "Present" ? "Atual" : exp.endDate.getFullYear()}` },
+    { label: "Período", value: `${exp.startDate.getFullYear()} – ${exp.endDate === "Present" ? "Atual" : exp.endDate.getFullYear()}` },
   ];
 
   return (
     <ClientPageWrapper>
       <article>
         {/* Header */}
-        <header className="relative overflow-hidden border-b">
-          <div className="bg-grid mask-fade pointer-events-none absolute inset-0" />
-          <div className="container relative py-12 md:py-16">
+        <header className="border-b">
+
+          <div className="container py-12 md:py-16">
             <Link
               href="/experience"
               className="inline-flex items-center text-sm text-muted-foreground hover:text-foreground"
@@ -56,7 +56,7 @@ export default function Experience({ params }: ExperiencePageProps) {
             <div className="mt-8 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
               <div className="max-w-3xl space-y-4">
                 {exp.tagline && (
-                  <p className="text-xs font-semibold uppercase tracking-[0.25em] text-primary">
+                  <p className="text-sm text-muted-foreground">
                     {exp.tagline}
                   </p>
                 )}
@@ -93,7 +93,7 @@ export default function Experience({ params }: ExperiencePageProps) {
 
         <div className="container py-12 md:py-16">
           {/* Cover */}
-          <div className="overflow-hidden rounded-3xl border bg-card p-3 shadow-2xl shadow-primary/5">
+          <div className="overflow-hidden rounded-2xl border bg-card p-2">
             <div className={cn("relative aspect-[3/2] overflow-hidden rounded-2xl", exp.coverBg ?? "bg-white")}>
               <Image
                 src={exp.coverImg}
@@ -110,7 +110,7 @@ export default function Experience({ params }: ExperiencePageProps) {
           <dl className="mt-10 grid gap-4 sm:grid-cols-3">
             {facts.map((f) => (
               <div key={f.label} className="rounded-2xl border bg-card p-5">
-                <dt className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
+                <dt className="text-sm text-muted-foreground">
                   {f.label}
                 </dt>
                 <dd className="mt-2 font-medium">{f.value}</dd>

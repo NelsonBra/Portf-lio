@@ -33,7 +33,7 @@ export default function CareerDetailPage({ params }: CareerDetailPageProps) {
     redirect("/career");
   }
 
-  const period = `${career.startDate.getFullYear()} — ${
+  const period = `${career.startDate.getFullYear()} – ${
     career.endDate === "Present" ? "Atual" : career.endDate.getFullYear()
   }`;
 

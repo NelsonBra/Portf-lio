@@ -13,7 +13,7 @@ interface TimelineProps {
 }
 
 const yearRange = (start: Date, end: Date | "Present") =>
-  `${new Date(start).getFullYear()} — ${
+  `${new Date(start).getFullYear()} – ${
     end === "Present" ? "Atual" : new Date(end).getFullYear()
   }`;
 

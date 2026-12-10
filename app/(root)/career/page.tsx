@@ -21,7 +21,6 @@ export const metadata: Metadata = {
 export default function CareerPage() {
   return (
     <PageContainer
-      eyebrow="Carreira"
       title={pagesConfig.career.title}
       description={pagesConfig.career.description}
     >
